@@ -10,7 +10,6 @@ internals.
 
 - [User manual (English)](User-Manual) — from the first start to everyday use.
 - [Manuale utente (italiano)](Manuale-Utente) — dall'avvio all'uso quotidiano.
-- [Adding an indexer](UI-Rules) — the rules every page follows.
 
 ## Guides
 
