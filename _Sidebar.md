@@ -4,6 +4,15 @@
 - [User manual](User-Manual)
 - [Manuale utente](Manuale-Utente)
 
+**Guides**
+
+- [Configuration](Configuration)
+- [Sources](Sources)
+- [Connecting apps](Connecting-Apps)
+- [Web interface](Web-Interface)
+- [Operations](Operations)
+- [Installation](Installation)
+
 **APIs**
 
 - [Torznab API](Torznab-API)
@@ -22,6 +31,7 @@
 - [Architecture](Architecture)
 - [Vault](Vault)
 - [QA](QA)
+- [Development](Development)
 
 **Project**
 
